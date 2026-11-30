@@ -6608,8 +6608,8 @@ minutos.
 
 | Campo | Valor |
 |---|---|
-| Enlace | Pendiente de publicación |
-| Duración | Pendiente de publicación |
+| Enlace |  |
+| Duración |  |
 | Versiones mostradas | `sst-api` `4645cde`, `sst-web` `9241253`, `sst-mobile` `c07622c` como mínimo |
 
 El video muestra los datos de `seed_demo` declarados como datos de demostración y no presenta
@@ -6757,8 +6757,8 @@ en el Anexo G.
 
 | Campo | Valor |
 |---|---|
-| Enlace | Pendiente de publicación |
-| Duración | Pendiente de publicación |
+| Enlace |  |
+| Duración |  |
 | Participantes | Se registran con el mismo formato de la sección 6.3.2 |
 
 ## Video About-the-Team
@@ -6776,8 +6776,8 @@ Outcome 4, como exige el enunciado.
 
 | Campo | Valor |
 |---|---|
-| Enlace | Pendiente de publicación |
-| Duración | Pendiente de publicación |
+| Enlace |  |
+| Duración |  |
 
 ---
 
@@ -6885,11 +6885,11 @@ disponibles; los enlaces a repositorios no sustituyen esos entregables.
 
 | Video | Sección | Enlace del video | Duración |
 |---|---|---|---|
-| About-the-Product | 5.3 | Pendiente de publicación | Sin duración registrada |
-| About-the-Product Intro (pre-lanzamiento) | 8.6.1 | Pendiente de publicación | Sin duración registrada |
-| App Validation | Conclusiones | Pendiente de publicación | Sin duración registrada |
-| About-the-Team | Conclusiones | Pendiente de publicación | Sin duración registrada |
-| Exposición del Trabajo Final (TF) | — | Pendiente de publicación | Sin duración registrada |
+| About-the-Product | 5.3 |  |  |
+| About-the-Product Intro (pre-lanzamiento) | 8.6.1 |  |  |
+| App Validation | Conclusiones |  |  |
+| About-the-Team | Conclusiones |  |  |
+| Exposición del Trabajo Final (TF) | — |  |  |
 
 ## Anexo B. Enlaces del proyecto
 
