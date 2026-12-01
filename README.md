@@ -43,6 +43,7 @@
 | 1.2 | 2026-11-08 | Villafuerte Tapia Renzo Alonso | Avance 2 (Sprint Review): Capítulo VI completo (suites de pruebas, análisis estático, registro de entrevistas de validación simuladas y evaluación heurística de la aplicación web, auditoría de experiencias de usuario); Capítulo VII de prácticas DevOps (integración, entrega, despliegue y monitoreo continuo); Capítulo VIII con planificación, diseño y ejecución del experimento (To-Be Sprint Backlogs), análisis e interpretación de resultados, Question Backlog re-priorizado y artefactos de Continuous Learning. Corrección de artefactos de entregas anteriores. |
 | 1.3 | 2026-11-25 | Villafuerte Tapia Renzo Alonso | Trabajo Final (TB2 — Release Review): Capítulo VIII reestructurado según el enunciado. Question Backlog con categoría, historia relacionada, responsable y método; Experiment Cards con Why, Assumption, Belief, What, Design, métricas y metas; hipótesis con Hypothesis Statement, H0, H1 y expresión estadística. Renumeración de la experimentación (8.3.3.1 a 8.6.2), evidencia To-Be de landing, web, Android y API verificada contra los commits, Team Collaboration Insights del ciclo To-Be, registro de entrevistas To-Be, guion del video intro y resumen con el framework Gees. Conclusiones finales, guiones de los videos App Validation y About-the-Team, bibliografía del método experimental, anexos con el corte técnico final y Student Outcome del trabajo final. Corrección de la matriz ética y del backlog de preguntas. |
 | 1.4 | 2026-11-30 | Villafuerte Tapia Renzo Alonso | Sprint 4 implementado en el API y la web: estado de los 56 elementos del sprint (5.2.1), evidencia web y del API (5.2.3 y 5.2.6), historias To-Be TB03, TB04 y TB05 implementadas (8.3.2 y 8.3.3), recomendaciones y corte técnico actualizados (Anexos G y H). Corrección del título de la sección 3.3. |
+| 1.5 | 2026-12-01 | Villafuerte Tapia Renzo Alonso | Resultados del experimento EXP-01 recalculados tras corregir el panel (solo operarios activos e intervalo con la t de Welch): 8.4.1, shareback, video, conclusiones y Student Outcome. El resultado sigue siendo no concluyente. |
 
 ---
 
@@ -338,7 +339,7 @@ Outcome 4.
 
 | Criterio específico | Acciones realizadas | Conclusiones |
 |---|---|---|
-| **4.c.1** Reconoce responsabilidad ética y profesional en situaciones de ingeniería de software | **Esquirva León Miguel Juan Diego**<br>**TF:** <!-- COMPLETAR: acciones concretas y verificables --><br><br>**Mora Blas Diego Alonzo**<br>**TF:** <!-- COMPLETAR: acciones concretas y verificables --><br><br>**Villafuerte Tapia Renzo Alonso**<br>**TB1:** Declaró en el Capítulo V el periodo real de ejecución del trabajo en lugar de repartir fechas de sprint que el historial público de commits no respalda. Separó en el Product Backlog lo construido de lo propuesto, para no atribuirle al prototipo capacidades que no tiene. Etiquetó los datos del comando `seed_demo` como datos de demostración, de modo que no puedan presentarse como evidencia del experimento. Declaró la conversión de Story Points a horas como una regla de estimación y no como una medición de tiempo real. Mantuvo sin publicar la cifra de accidentes del MTPE mientras no contara con su fuente citada.<br><br>**TB2:** Implementó en el API y en el panel web el aviso de datos de demostración y el intervalo de confianza al 95 % del experimento (TB01 y TB02), para que el panel no comunique una diferencia sin su precisión. En el análisis de resultados (8.4.1) declaró que los datos provienen de `seed_demo` y no rechazó H₀ porque el intervalo contiene el cero, en lugar de reportar el +40,95 % como un logro. Declaró como simuladas las entrevistas de validación de 6.3.2 y bajó a confianza "Baja" los aprendizajes que dependen solo de ellas. Marcó por estado las historias To-Be implementadas y pendientes (8.3.2 y 8.3.3.1).<br><br>**TF:** Documentó la evidencia To-Be (8.3.3.2 a 8.3.3.5) a partir de los commits y pruebas de cada repositorio, y registró como pendientes TB03, TB04 y TB05 y los work-items de Android en lugar de describirlos como construidos. No registró entrevistas To-Be que no se realizaron (8.3.4.2). Actualizó el corte técnico del Anexo G: retiró la diferencia del registro público al verificar su corrección y su prueba, y mantuvo abierta la de la búsqueda por UUID. Declaró en 8.3.3.6 que los commits del ciclo se concentran en un integrante, sin repartirlos de forma artificial. | **Conclusión del grupo:** la responsabilidad profesional en este proyecto se ejerció sobre todo al decidir qué no afirmar: datos de demostración declarados como tales, resultados no concluyentes reportados como no concluyentes e historias pendientes marcadas como pendientes. Un informe que declara sus límites puede verificarse contra el código; uno que los esconde no resiste la primera revisión. |
+| **4.c.1** Reconoce responsabilidad ética y profesional en situaciones de ingeniería de software | **Esquirva León Miguel Juan Diego**<br>**TF:** <!-- COMPLETAR: acciones concretas y verificables --><br><br>**Mora Blas Diego Alonzo**<br>**TF:** <!-- COMPLETAR: acciones concretas y verificables --><br><br>**Villafuerte Tapia Renzo Alonso**<br>**TB1:** Declaró en el Capítulo V el periodo real de ejecución del trabajo en lugar de repartir fechas de sprint que el historial público de commits no respalda. Separó en el Product Backlog lo construido de lo propuesto, para no atribuirle al prototipo capacidades que no tiene. Etiquetó los datos del comando `seed_demo` como datos de demostración, de modo que no puedan presentarse como evidencia del experimento. Declaró la conversión de Story Points a horas como una regla de estimación y no como una medición de tiempo real. Mantuvo sin publicar la cifra de accidentes del MTPE mientras no contara con su fuente citada.<br><br>**TB2:** Implementó en el API y en el panel web el aviso de datos de demostración y el intervalo de confianza al 95 % del experimento (TB01 y TB02), para que el panel no comunique una diferencia sin su precisión. En el análisis de resultados (8.4.1) declaró que los datos provienen de `seed_demo` y no rechazó H₀ porque el intervalo contiene el cero, en lugar de reportar el +111,43 % como un logro, y corrigió el panel para que cuente solo a los operarios y use la t de Welch. Declaró como simuladas las entrevistas de validación de 6.3.2 y bajó a confianza "Baja" los aprendizajes que dependen solo de ellas. Marcó por estado las historias To-Be implementadas y pendientes (8.3.2 y 8.3.3.1).<br><br>**TF:** Documentó la evidencia To-Be (8.3.3.2 a 8.3.3.5) a partir de los commits y pruebas de cada repositorio, y registró como pendientes TB03, TB04 y TB05 y los work-items de Android en lugar de describirlos como construidos. No registró entrevistas To-Be que no se realizaron (8.3.4.2). Actualizó el corte técnico del Anexo G: retiró la diferencia del registro público al verificar su corrección y su prueba, y mantuvo abierta la de la búsqueda por UUID. Declaró en 8.3.3.6 que los commits del ciclo se concentran en un integrante, sin repartirlos de forma artificial. | **Conclusión del grupo:** la responsabilidad profesional en este proyecto se ejerció sobre todo al decidir qué no afirmar: datos de demostración declarados como tales, resultados no concluyentes reportados como no concluyentes e historias pendientes marcadas como pendientes. Un informe que declara sus límites puede verificarse contra el código; uno que los esconde no resiste la primera revisión. |
 | **4.c.2** Emite juicios informados considerando el impacto de las soluciones de ingeniería de software en contextos globales, económicos, ambientales y sociales | **Esquirva León Miguel Juan Diego**<br>**TF:** <!-- COMPLETAR: acciones concretas y verificables --><br><br>**Mora Blas Diego Alonzo**<br>**TF:** <!-- COMPLETAR: acciones concretas y verificables --><br><br>**Villafuerte Tapia Renzo Alonso**<br>**TB1:** Restringió el alcance a Android nativo por la distribución de dispositivos del segmento objetivo, y dejó la decisión documentada como tal en lugar de presentarla como omisión. Diseñó la captura sin conexión porque la conectividad en obra, planta y unidad minera es intermitente: una decisión tomada por el contexto del usuario y no por preferencia técnica. Dejó fuera del alcance la vigilancia médica ocupacional, por tratarse de datos de salud cuyo tratamiento excede lo que el equipo puede sostener. Especificó la geolocalización como opcional y revocable y el reporte anónimo de actos inseguros, reconociendo que el trabajador puede temer represalias. Sujetó el tratamiento de DNI, teléfono, fotografías y ubicación a la Ley N° 29733 en el acuerdo de servicio del producto.<br><br>**TB2:** Decidió no cambiar el formulario por defecto hasta alcanzar el tamaño de muestra de 8.2.5, para no imponer a los trabajadores un cambio basado en ruido estadístico. Priorizó en el To-Be Sprint Backlog el aviso de cierre al reportante (TB05), porque el operario que no ve resultado deja de reportar, y la notificación de hallazgos críticos (TB04), que reduce el tiempo de exposición al riesgo. Planificó el registro de auditoría de exportaciones (TB03) como obligación derivada de la Ley N° 29733. Propuso ocultar al usuario la variante del experimento, señalada en la evaluación heurística como fuente de sesgo.<br><br>**TF:** Planteó la salida al mercado con el framework Gees (8.6.2) sin presentar el formulario rápido como un hecho comprobado mientras Q1 siga sin concluir. Recomendó filtrar por empresa la búsqueda por UUID antes de cualquier uso en producción, porque un reintento podría devolver datos de trabajadores de otra empresa. Vinculó el experimento del reporte anónimo (EXP-09) con la historia US116, que oculta la identidad del autor incluso al supervisor y al comité, para medir si el temor a represalias frena el reporte. | **Conclusión del grupo:** las decisiones de diseño de Resguardo se tomaron por quién lo usa y en qué condiciones: un operario con guantes, sin señal y con temor a represalias. Operación sin conexión, formulario corto, ubicación revocable y anonimato responden a ese contexto, y su efecto real todavía debe medirse con usuarios reales antes de afirmarlo. |
 
 El enunciado del trabajo final pide, además del cuadro anterior, **una subsección por cada
@@ -430,11 +431,13 @@ delante.
 
 En este avance la presión fue la contraria a la del anterior: ya no se trataba de no inflar lo
 construido, sino de no inflar lo medido. El panel del experimento A/B mostraba que el formulario
-rápido generaba un 40,95 % más de reportes por usuario, y esa cifra, sola, parecía confirmar la
-hipótesis. Implementé en el API y en el panel web el intervalo de confianza al 95 % con la
-aproximación de Welch y el aviso de datos de demostración (TB01 y TB02). Con eso a la vista, el
-resultado honesto fue otro: el intervalo contiene el cero, la muestra es de tres y cuatro usuarios,
-y los datos los genera `seed_demo`. En el análisis de 8.4.1 escribí que no se rechaza H₀ y que el
+rápido generaba un 111,43 % más de reportes por usuario, y esa cifra, sola, parecía confirmar la
+hipótesis e incluso superar su meta. Implementé en el API y en el panel web el intervalo de
+confianza al 95 % con la prueba t de Welch y el aviso de datos de demostración (TB01 y TB02), y
+corregí dos errores del cálculo que favorecían al formulario rápido: el panel contaba como
+participante a un supervisor y usaba la aproximación normal con dos sujetos. Con eso a la vista,
+el resultado honesto fue otro: el intervalo contiene el cero, la muestra es de dos y cuatro
+operarios, y los datos los genera `seed_demo`. En el análisis de 8.4.1 escribí que no se rechaza H₀ y que el
 experimento sirve para verificar la instrumentación, no para concluir sobre el negocio.
 
 Con el mismo criterio declaré como simuladas las entrevistas de validación de 6.3.2 y reduje la
@@ -445,7 +448,7 @@ reales opiniones que nadie expresó.
 **Sobre el criterio 4.c.2 — juicios informados y su impacto.**
 
 Un resultado no concluyente también es una decisión con consecuencias. Si el equipo hubiera
-cambiado el formulario por defecto a partir de ese +40,95 %, habría impuesto a todos los
+cambiado el formulario por defecto a partir de ese +111,43 %, habría impuesto a todos los
 trabajadores un cambio sostenido en ruido estadístico. Por eso la decisión de la sesión de
 shareback fue mantener Q1 en ejecución hasta reunir el tamaño de muestra calculado en 8.2.5.
 
@@ -480,7 +483,7 @@ técnico del Anexo G refleja las dos cosas: lo que se corrigió y lo que sigue a
 
 **Sobre el criterio 4.c.2 — juicios informados y su impacto.**
 
-El plan de salida al mercado (8.6.2) podía usar el +40,95 % del panel como argumento de venta. No
+El plan de salida al mercado (8.6.2) podía usar el +111,43 % del panel como argumento de venta. No
 lo hace, porque ese número viene de datos de demostración y su intervalo contiene el cero.
 Vender un producto con un resultado que no se sostiene sería trasladar el error al cliente, y en
 seguridad laboral el cliente decide sobre la exposición al riesgo de sus trabajadores.
@@ -6058,7 +6061,7 @@ respuesta de los existentes.
 
 | Endpoint | Método | Cambio To-Be | Historia |
 |---|---|---|---|
-| `/api/v1/experiments/<key>/results/` | GET | Devuelve `difference`, `standard_error`, `ci_low`, `ci_high`, `lift_pct` y una lectura en texto (`reading`) que declara el resultado no concluyente cuando el intervalo contiene el cero (Welch, Z = 1,96) | TB02 |
+| `/api/v1/experiments/<key>/results/` | GET | Devuelve `difference`, `standard_error`, `ci_low`, `ci_high`, `lift_pct` y una lectura en texto (`reading`) que declara el resultado no concluyente cuando el intervalo contiene el cero. Desde [sst-api#15](https://github.com/sst-peru/sst-api/pull/15) el intervalo usa el valor crítico de la t de Student con los grados de libertad de Welch (`degrees_of_freedom`, `critical_value`) y, desde [sst-api#14](https://github.com/sst-peru/sst-api/pull/14), solo cuenta a los operarios activos de la empresa | TB02 |
 | `/api/v1/experiments/<key>/results/` | GET | Devuelve `demo_data` cuando la empresa es la de demostración, y `sample_sufficient` con `min_users_per_variant` (20) para avisar si la muestra no alcanza | TB01 |
 | `/api/v1/experiments/` | POST, PUT, PATCH, DELETE | Solo un administrador puede modificar o borrar el experimento: antes cualquier operario podía borrarlo, y con él la trazabilidad de las asignaciones | Corrección asociada |
 
@@ -6551,32 +6554,40 @@ la hipótesis de negocio. El propio panel lo declara (historia TB01).
 
 | Variante | Usuarios | Reportes | Reportes por usuario | Desviación estándar | MTTR (h) |
 |---|---|---|---|---|---|
-| Formulario rápido (3-4 taps) | 3 | 37 | 12,33 | 10,79 | 92,26 |
+| Formulario rápido (3-4 taps) | 2 | 37 | 18,50 | 2,12 | 92,26 |
 | Formulario largo (10+ campos) | 4 | 35 | 8,75 | 0,96 | 93,19 |
 
 **Prueba estadística**
 
 | Indicador | Valor |
 |---|---|
-| Diferencia observada (rápido − largo) | +3,58 reportes por usuario |
-| Error estándar (Welch) | 6,246 |
-| Intervalo de confianza al 95 % | [−8,66 ; 15,82] |
-| Variación relativa | +40,95 % |
+| Diferencia observada (rápido − largo) | +9,75 reportes por usuario |
+| Error estándar (Welch) | 1,575 |
+| Grados de libertad (Welch-Satterthwaite) | 1,21 |
+| Valor crítico t (95 %, dos colas) | 8,52 |
+| Intervalo de confianza al 95 % | [−3,66 ; 23,16] |
+| Estadístico t / p-valor | 6,19 / 0,073 |
+| Variación relativa | +111,43 % |
 | Efecto esperado por la hipótesis | ≈ +100 % |
 | ¿Se distingue del azar? (α = 0,05, dos colas) | No |
 
 **Interpretación**
 
-1. **No se rechaza H0-01.** El intervalo de confianza contiene el cero, por lo que la diferencia
-   observada no se distingue del azar. El resultado no prueba que ambos formularios sean
-   iguales; solo indica que la evidencia no alcanza para afirmar que son distintos.
-2. **La muestra es insuficiente.** Cada variante tiene menos de 20 usuarios (3 y 4), por debajo
-   del mínimo que el panel considera razonable para la aproximación normal y del tamaño
-   calculado en la sección 8.2.5. Con tan pocos sujetos el intervalo es demasiado ancho para
-   concluir.
-3. **La variabilidad del grupo rápido es alta.** Su desviación estándar (10,79) es más de diez
-   veces la del grupo largo (0,96): la media del grupo rápido depende de uno o dos usuarios muy
-   activos. Esto justifica haber usado la aproximación de Welch, que no asume varianzas iguales.
+1. **No se rechaza H0-01.** El intervalo de confianza contiene el cero (p = 0,073), por lo que la
+   diferencia observada no se distingue del azar. El +111,43 % supera la meta de la hipótesis,
+   pero con dos sujetos esa cifra no es evidencia: el resultado no prueba que ambos formularios
+   sean iguales ni que sean distintos.
+2. **La muestra es insuficiente.** Las variantes tienen 2 y 4 operarios, muy por debajo del
+   tamaño calculado en la sección 8.2.5 (12 por grupo). Con tan pocos sujetos la t de Welch
+   tiene 1,21 grados de libertad y un valor crítico de 8,52, de modo que el intervalo es
+   demasiado ancho para concluir.
+3. **Se corrigieron dos errores de la medición.** El panel contaba como participante a un
+   supervisor que había abierto el formulario (asignado a la variante rápida, sin reportes), en
+   contra del criterio de inclusión de 8.2.4 ([sst-api#14](https://github.com/sst-peru/sst-api/pull/14)), y calculaba el intervalo con el 1,96 de la
+   normal ([sst-api#15](https://github.com/sst-peru/sst-api/pull/15)). Con la aproximación normal el intervalo habría sido [6,66 ; 12,84] y habría
+   declarado concluyente un resultado con dos sujetos: el error que este análisis debía evitar.
+   Las cifras de esta sección son las corregidas; las versiones anteriores del informe reportaban
+   3 y 4 usuarios, +40,95 % e intervalo [−8,66 ; 15,82].
 4. **La métrica de control se mantiene estable.** El MTTR es prácticamente igual en ambas
    variantes (92,26 h y 93,19 h), así que el formulario rápido no empeora el tiempo de cierre
    de los hallazgos.
@@ -6591,7 +6602,7 @@ la hipótesis de negocio. El propio panel lo declara (historia TB01).
 ejecutará un piloto con usuarios reales durante la ventana de 14 días definida en la sección
 8.2.5, hasta alcanzar el tamaño de muestra calculado. La infraestructura de medición queda
 validada: la asignación es determinística, los reportes se atribuyen a la variante grabada en
-cada reporte y el panel calcula el intervalo de confianza correctamente.
+cada reporte, solo cuentan los operarios activos y el intervalo usa la t de Welch.
 
 **Lectura cualitativa: entrevistas To-Be (8.3.4.2)**
 
@@ -6681,7 +6692,7 @@ flowchart LR
 | # | Aprendizaje | Evidencia | Confianza | Acción |
 |---|---|---|---|---|
 | 1 | La infraestructura del experimento funciona de punta a punta: asignación determinística, atribución por reporte e intervalo de confianza | Panel del experimento (8.4.1) | Alta | Mantenerla para el piloto real |
-| 2 | Con menos de 20 usuarios por variante no es posible concluir | Intervalo [−8,66 ; 15,82] | Alta | No decidir sobre Q1 hasta alcanzar el tamaño de muestra de 8.2.5 |
+| 2 | Con menos de 20 usuarios por variante no es posible concluir | Intervalo [−3,66 ; 23,16] con 2 y 4 operarios | Alta | No decidir sobre Q1 hasta alcanzar el tamaño de muestra de 8.2.5 |
 | 3 | La métrica "reportes con foto" no se está registrando o no hay datos | 0 reportes con foto en ambas variantes | Media | Revisar la instrumentación antes del piloto |
 | 4 | El formulario rápido no perjudica el tiempo de cierre | MTTR 92,26 h frente a 93,19 h | Media | Mantener MTTR como métrica de control |
 | 5 | Los usuarios esperan ser avisados cuando su reporte avanza | Entrevistas E1 y E4 (6.3.2, simuladas) y ET2 y ET8 (8.3.4.2) | Media | Implementar TB05 en el Sprint 4 y medir su efecto (Q11) |
@@ -6724,7 +6735,7 @@ minutos.
 | Versiones mostradas | `sst-api` `4645cde`, `sst-web` `9241253`, `sst-mobile` `c07622c` como mínimo |
 
 El video muestra los datos de `seed_demo` declarados como datos de demostración y no presenta
-el +40,95 % del panel como un resultado del experimento.
+el +111,43 % del panel como un resultado del experimento.
 
 ### 8.6.2. Resumen usando Gees Framework
 
@@ -6807,8 +6818,9 @@ dato del experimento es tan confiable como el dato operativo.
 **Sobre el ciclo de experimentación.** El Capítulo VIII convirtió supuestos del equipo en diez
 preguntas priorizadas, diez Experiment Cards y nueve hipótesis con su hipótesis nula, su prueba
 estadística y su regla de decisión. La primera, Q1, se ejecutó sobre los datos de demostración
-y el resultado es **no concluyente**: el formulario rápido muestra un +40,95 % de reportes por
-usuario, pero el intervalo de confianza al 95 % va de −8,66 a +15,82 y contiene el cero. El
+y el resultado es **no concluyente**: el formulario rápido muestra un +111,43 % de reportes por
+usuario, pero con 2 y 4 operarios el intervalo de confianza al 95 % (t de Welch) va de −3,66 a
++23,16 y contiene el cero. El
 ciclo no confirmó la hipótesis, pero sí validó que la medición funciona de punta a punta, y eso
 es lo que permite ejecutar el piloto real con confianza en el dato.
 
