@@ -44,6 +44,7 @@
 | 1.3 | 2026-11-25 | Villafuerte Tapia Renzo Alonso | Trabajo Final (TB2 — Release Review): Capítulo VIII reestructurado según el enunciado. Question Backlog con categoría, historia relacionada, responsable y método; Experiment Cards con Why, Assumption, Belief, What, Design, métricas y metas; hipótesis con Hypothesis Statement, H0, H1 y expresión estadística. Renumeración de la experimentación (8.3.3.1 a 8.6.2), evidencia To-Be de landing, web, Android y API verificada contra los commits, Team Collaboration Insights del ciclo To-Be, registro de entrevistas To-Be, guion del video intro y resumen con el framework Gees. Conclusiones finales, guiones de los videos App Validation y About-the-Team, bibliografía del método experimental, anexos con el corte técnico final y Student Outcome del trabajo final. Corrección de la matriz ética y del backlog de preguntas. |
 | 1.4 | 2026-11-30 | Villafuerte Tapia Renzo Alonso | Sprint 4 implementado en el API y la web: estado de los 56 elementos del sprint (5.2.1), evidencia web y del API (5.2.3 y 5.2.6), historias To-Be TB03, TB04 y TB05 implementadas (8.3.2 y 8.3.3), recomendaciones y corte técnico actualizados (Anexos G y H). Corrección del título de la sección 3.3. |
 | 1.5 | 2026-12-01 | Villafuerte Tapia Renzo Alonso | Resultados del experimento EXP-01 recalculados tras corregir el panel (solo operarios activos e intervalo con la t de Welch): 8.4.1, shareback, video, conclusiones y Student Outcome. El resultado sigue siendo no concluyente. |
+| 1.6 | 2026-12-01 | Villafuerte Tapia Renzo Alonso | Capturas del panel web actualizadas al diseño final: barra superior fija, menú lateral por grupos, tablero con estado de cada indicador y gráfico de MTTR por severidad (4.6.3 y 5.2.3). |
 
 ---
 
@@ -2444,7 +2445,7 @@ Las pantallas implementadas reemplazan al mock-up estático: se muestran tal com
 
 <p align="center"><img src="assets/img/evidencia-web-tablero.png" alt="Tablero de SST" width="900"></p>
 
-*Figura. Tablero de SST con los indicadores de gestión.*
+*Figura. Tablero de SST: indicadores de gestión con su estado y MTTR por severidad en gráfico y tabla.*
 
 <p align="center"><img src="assets/img/evidencia-web-reportes.png" alt="Bandeja de reportes" width="900"></p>
 
@@ -3891,7 +3892,9 @@ no se presenta como captura de una implementación.
 
 ### 5.2.3. Implemented Frontend-Web Application Evidence
 
-**Capturas del panel web en ejecución** (entorno local con datos de `seed_demo`, rol supervisor, 9 de noviembre de 2026):
+**Capturas del panel web en ejecución** (entorno local con datos de `seed_demo`, rol supervisor salvo el nuevo reporte, tomado como operario, 1 de diciembre de 2026).
+
+Todas las pantallas del sistema comparten la misma estructura. El menú lateral agrupa las opciones por tema y se desplaza solo. La barra superior queda fija y muestra la empresa, la unidad de SST, la fecha, el alto contraste, el idioma y las notificaciones pendientes. Solo el contenido se desplaza, así que la barra superior siempre está visible.
 
 <p align="center"><img src="assets/img/evidencia-web-acceso.png" alt="Acceso" width="900"></p>
 
@@ -3899,11 +3902,11 @@ no se presenta como captura de una implementación.
 
 <p align="center"><img src="assets/img/evidencia-web-registro.png" alt="Registro" width="900"></p>
 
-*Figura. Registro: alta de trabajador con el RUC de la empresa.*
+*Figura. Registro: elección entre registrar una empresa o registrarse como trabajador con el RUC de la empresa.*
 
 <p align="center"><img src="assets/img/evidencia-web-tablero.png" alt="Tablero" width="900"></p>
 
-*Figura. Tablero: indicadores de MTTR, inspecciones y comité.*
+*Figura. Tablero: indicadores de MTTR, inspecciones, monitoreo y comité. Cada uno marca si está en orden, requiere seguimiento o requiere acción.*
 
 <p align="center"><img src="assets/img/evidencia-web-reportes.png" alt="Reportes" width="900"></p>
 
@@ -3915,7 +3918,7 @@ no se presenta como captura de una implementación.
 
 <p align="center"><img src="assets/img/evidencia-web-detalle.png" alt="Detalle" width="900"></p>
 
-*Figura. Detalle: hallazgo cerrado con su bitácora.*
+*Figura. Detalle: hallazgo en proceso con su bitácora, la asignación de responsable y el cierre con acción correctiva.*
 
 <p align="center"><img src="assets/img/evidencia-web-accidentes.png" alt="Accidentes" width="900"></p>
 
