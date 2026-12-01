@@ -4373,7 +4373,7 @@ Pruebas que ejercitan el API completo: enrutamiento, permisos, serialización y 
 
 <p align="center"><img src="assets/img/evidencia-pytest.png" alt="Ejecución de pytest" width="900"></p>
 
-*Figura. Ejecución de la suite del API: 211 pruebas aprobadas.*
+*Figura. Ejecución de la suite del API sobre `develop` (commit `049fb23`, 30/11/2026): 263 pruebas aprobadas.*
 
 
 ### 6.1.3. Core Behavior-Driven Development
@@ -7062,9 +7062,10 @@ Ver la sección [Student Outcome](#student-outcome) de este informe.
 
 ## Anexo G. Corte de evidencia técnica
 
-Inspección de las ramas públicas `develop` al 25 de noviembre de 2026, para la versión final
-del informe. Se consultó código y configuración; no se ejecutaron las aplicaciones, sus suites
-ni sus despliegues en esta actualización.
+Inspección de las ramas públicas `develop` al 30 de noviembre de 2026, para la versión final
+del informe. Se consultó código y configuración, se ejecutó la suite del API (263 pruebas
+aprobadas, figura de 6.1) y las pruebas de extremo a extremo y de accesibilidad de la web pasaron
+en su pipeline. No se ejecutaron despliegues ni el entorno con contenedores en esta actualización.
 
 | Componente | Commit consultado | Evidencia disponible |
 |---|---|---|
