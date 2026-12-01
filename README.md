@@ -42,6 +42,7 @@
 | 1.1 | 2026-10-07 | Villafuerte Tapia Renzo Alonso | Especificación de requisitos del Capítulo III: diecinueve épicas, 128 historias de usuario con criterios de aceptación en Gherkin y columna de plataforma, 34 historias técnicas y Product Backlog priorizado de 162 elementos con sus Story Points. Capítulo V: Sprint Backlogs desglosados en work-items con estimación en horas y área responsable, acuerdo de nivel de servicio del producto como SaaS, y documentación del flujo de trabajo con GitFlow y Conventional Commits. Capítulo IV: arquitectura de información y sistema de navegación verificados contra el código, y diagrama entidad-relación completo contrastado con los modelos de datos. Desarrollo del API REST, del panel web y de la aplicación Android. |
 | 1.2 | 2026-11-08 | Villafuerte Tapia Renzo Alonso | Avance 2 (Sprint Review): Capítulo VI completo (suites de pruebas, análisis estático, registro de entrevistas de validación simuladas y evaluación heurística de la aplicación web, auditoría de experiencias de usuario); Capítulo VII de prácticas DevOps (integración, entrega, despliegue y monitoreo continuo); Capítulo VIII con planificación, diseño y ejecución del experimento (To-Be Sprint Backlogs), análisis e interpretación de resultados, Question Backlog re-priorizado y artefactos de Continuous Learning. Corrección de artefactos de entregas anteriores. |
 | 1.3 | 2026-11-25 | Villafuerte Tapia Renzo Alonso | Trabajo Final (TB2 — Release Review): Capítulo VIII reestructurado según el enunciado. Question Backlog con categoría, historia relacionada, responsable y método; Experiment Cards con Why, Assumption, Belief, What, Design, métricas y metas; hipótesis con Hypothesis Statement, H0, H1 y expresión estadística. Renumeración de la experimentación (8.3.3.1 a 8.6.2), evidencia To-Be de landing, web, Android y API verificada contra los commits, Team Collaboration Insights del ciclo To-Be, registro de entrevistas To-Be, guion del video intro y resumen con el framework Gees. Conclusiones finales, guiones de los videos App Validation y About-the-Team, bibliografía del método experimental, anexos con el corte técnico final y Student Outcome del trabajo final. Corrección de la matriz ética y del backlog de preguntas. |
+| 1.4 | 2026-11-30 | Villafuerte Tapia Renzo Alonso | Sprint 4 implementado en el API y la web: estado de los 56 elementos del sprint (5.2.1), evidencia web y del API (5.2.3 y 5.2.6), historias To-Be TB03, TB04 y TB05 implementadas (8.3.2 y 8.3.3), recomendaciones y corte técnico actualizados (Anexos G y H). Corrección del título de la sección 3.3. |
 
 ---
 
@@ -143,6 +144,7 @@ en ella, aunque sí están en el historial del repositorio.
     - [EP19 — Seguridad y privacidad de datos](#ep19--seguridad-y-privacidad-de-datos)
     - [Ampliaciones propuestas sobre épicas existentes](#ampliaciones-propuestas-sobre-épicas-existentes)
     - [Historias técnicas](#historias-técnicas)
+  - [3.3. Product Backlog](#33-product-backlog)
     - [Sprint 1 — El ciclo de vida del hallazgo](#sprint-1--el-ciclo-de-vida-del-hallazgo)
     - [Sprint 2 — Captura en campo, accidentes y experimento A/B](#sprint-2--captura-en-campo-accidentes-y-experimento-ab)
     - [Sprint 3 — Cuentas, registros obligatorios, capacitación y despliegue](#sprint-3--cuentas-registros-obligatorios-capacitación-y-despliegue)
@@ -1715,7 +1717,9 @@ propuestas y quedan en el backlog.
 | TS31 | Resolución de conflictos de sincronización | **Como** equipo de datos **quiero** una regla explícita de resolución de conflictos **para** que dos ediciones simultáneas no se pisen en silencio. | **Cuando** llega una actualización sobre un registro modificado después de la copia local<br>**Entonces** el API rechaza el cambio indicando el conflicto y el cliente muestra ambas versiones | sst-api, sst-mobile | Sprint 2 | EP02 |
 | TS32 | Accesibilidad verificada en el pipeline | **Como** equipo **quiero** que el pipeline revise contraste y etiquetas accesibles **para** que la accesibilidad no dependa de acordarse. | **Cuando** se ejecuta el pipeline de la web<br>**Entonces** falla si aparecen violaciones de contraste o controles sin nombre accesible | sst-web, sst-mobile | Sprint 4 | EP10 |
 | TS33 | Textos externalizados para traducción | **Como** empresa con personal quechuahablante **quiero** que los textos estén externalizados **para** poder ofrecer la aplicación en otro idioma sin recompilar la lógica. | **Cuando** se agrega un idioma<br>**Entonces** basta añadir el archivo de textos y la interfaz cambia según la preferencia del usuario | sst-web, sst-mobile | Sprint 4 | EP18 |
-| TS34 | Entorno reproducible con contenedores | **Como** nuevo integrante del equipo **quiero** levantar todo el entorno con un comando **para** empezar a trabajar el primer día. | **Cuando** ejecuto el comando de composición<br>**Entonces** quedan corriendo el API, la base de datos y la web, con datos de demostración cargados | sst-api, sst-web | Sprint 4 | EP10 |## 3.3. Product Backlog
+| TS34 | Entorno reproducible con contenedores | **Como** nuevo integrante del equipo **quiero** levantar todo el entorno con un comando **para** empezar a trabajar el primer día. | **Cuando** ejecuto el comando de composición<br>**Entonces** quedan corriendo el API, la base de datos y la web, con datos de demostración cargados | sst-api, sst-web | Sprint 4 | EP10 |
+
+## 3.3. Product Backlog
 
 El backlog completo son **162 elementos**: las 128 historias de usuario, agrupadas en diecinueve
 épicas, y las 34 historias técnicas. El orden es de prioridad de negocio, no cronológico: primero
@@ -3761,6 +3765,83 @@ Este sprint cierra el alcance del producto: a partir de aquí Resguardo sustituy
 | Sprint 4 | TS34 | Entorno reproducible con contenedores | Sprint4-T167 | Configurar «Entorno reproducible con contenedores» | 2 | DevOps |
 | Sprint 4 | TS34 | Entorno reproducible con contenedores | Sprint4-T168 | Verificar «Entorno reproducible con contenedores» en el pipeline | 1 | DevOps |
 
+
+**Estado de implementación del Sprint 4 (corte del 30/11/2026)**
+
+El incremento del Sprint 4 se integró en `develop` mediante cinco Pull Requests del API
+([sst-api#9](https://github.com/sst-peru/sst-api/pull/9) a [sst-api#13](https://github.com/sst-peru/sst-api/pull/13)) y uno de la web ([sst-web#11](https://github.com/sst-peru/sst-web/pull/11)), todos con el pipeline en verde. Este corte
+cubre el API y el panel web; las partes de la aplicación Android del sprint siguen pendientes.
+
+| Resultado | Elementos |
+|---|---|
+| Implementados en todas las plataformas de su alcance | 34 |
+| Implementados en API y web, con su parte Android o un proveedor externo pendiente | 19 |
+| Pendientes (solo Android) | 3 |
+| **Total** | **56** |
+
+| # | ID | Historia | Estado | Evidencia |
+|---|---|---|---|---|
+| 1 | US36 | Tasa de cumplimiento de inspecciones | API y web implementados; app Android pendiente | Existente (Sprint 3) |
+| 2 | US30 | Constitución del comité | Implementada | Existente |
+| 3 | US31 | Miembros y paridad | Implementada | Existente |
+| 4 | US32 | Acta de reunión | Implementada | Existente |
+| 5 | US33 | Control de quórum | API y web implementados; app Android pendiente | Existente |
+| 6 | US34 | Acuerdos con responsable y plazo | Implementada | Existente |
+| 7 | US58 | Advertencia de comité no paritario | Implementada | Existente |
+| 8 | US59 | Seguimiento del estado de los acuerdos | Implementada | Existente |
+| 9 | US60 | Consultar las actas desde el celular | Pendiente | El API ya expone las actas; falta la pantalla Android |
+| 10 | US37 | Exportación de evidencia | Implementada | Existente |
+| 11 | US61 | MTTR por severidad | API y web implementados; app Android pendiente | Existente |
+| 12 | US62 | Exportar cada registro obligatorio | Implementada | Existente |
+| 13 | US63 | Resumen de hallazgos | API y web implementados; app Android pendiente | Existente |
+| 14 | US65 | Identidad visual consistente | API y web implementados; app Android pendiente | [sst-web#11](https://github.com/sst-peru/sst-web/pull/11) |
+| 15 | US66 | Navegación siempre accesible | API y web implementados; app Android pendiente | Existente (menú fijo) |
+| 16 | US67 | Uso desde pantallas pequeñas | Implementada | Existente |
+| 17 | US68 | Errores comprensibles | API y web implementados; app Android pendiente | [sst-web#11](https://github.com/sst-peru/sst-web/pull/11) |
+| 18 | US93 | Registro de monitoreo de agentes | Implementada | [sst-api#11](https://github.com/sst-peru/sst-api/pull/11) · [sst-web#11](https://github.com/sst-peru/sst-web/pull/11) |
+| 19 | US94 | Alerta por exceder el límite permisible | Implementada | [sst-api#11](https://github.com/sst-peru/sst-api/pull/11) · [sst-web#11](https://github.com/sst-peru/sst-web/pull/11) |
+| 20 | US95 | Programa de monitoreo | Implementada | [sst-api#11](https://github.com/sst-peru/sst-api/pull/11) · [sst-web#11](https://github.com/sst-peru/sst-web/pull/11) |
+| 21 | US96 | Registro de empresa contratista | Implementada | [sst-api#11](https://github.com/sst-peru/sst-api/pull/11) · [sst-web#11](https://github.com/sst-peru/sst-web/pull/11) |
+| 22 | US97 | Documentación de seguridad de la contratista | Implementada | [sst-api#11](https://github.com/sst-peru/sst-api/pull/11) · [sst-web#11](https://github.com/sst-peru/sst-web/pull/11) |
+| 23 | US98 | Trabajadores de contratista reportando | API y web implementados; app Android pendiente | [sst-api#11](https://github.com/sst-peru/sst-api/pull/11) · [sst-web#11](https://github.com/sst-peru/sst-web/pull/11) |
+| 24 | US99 | Permiso de trabajo de alto riesgo | API y web implementados; app Android pendiente | [sst-api#11](https://github.com/sst-peru/sst-api/pull/11) · [sst-web#11](https://github.com/sst-peru/sst-web/pull/11) |
+| 25 | US100 | Aviso de hallazgo crítico sin asignar | API y web implementados; app Android pendiente | [sst-api#9](https://github.com/sst-peru/sst-api/pull/9) · [sst-web#11](https://github.com/sst-peru/sst-web/pull/11) |
+| 26 | US101 | Aviso de cierre al reportante | API y web implementados; app Android pendiente | [sst-api#9](https://github.com/sst-peru/sst-api/pull/9) · [sst-web#11](https://github.com/sst-peru/sst-web/pull/11) |
+| 27 | US102 | Aviso de asignación | API y web implementados; app Android pendiente | [sst-api#9](https://github.com/sst-peru/sst-api/pull/9) · [sst-web#11](https://github.com/sst-peru/sst-web/pull/11) |
+| 28 | US103 | Resumen diario para el comité | Implementada | [sst-api#9](https://github.com/sst-peru/sst-api/pull/9) · [sst-web#11](https://github.com/sst-peru/sst-web/pull/11) |
+| 29 | US104 | Aviso de acuerdo del comité por vencer | API y web implementados; app Android pendiente | [sst-api#9](https://github.com/sst-peru/sst-api/pull/9) · [sst-web#11](https://github.com/sst-peru/sst-web/pull/11) |
+| 30 | US105 | Preferencias de notificación | API y web implementados; app Android pendiente | [sst-api#9](https://github.com/sst-peru/sst-api/pull/9) · [sst-web#11](https://github.com/sst-peru/sst-web/pull/11) |
+| 31 | US106 | Alta de empresa desde la landing | Implementada | Existente (`/registro/empresa`) |
+| 32 | US107 | Datos y configuración de la empresa | Implementada | [sst-api#12](https://github.com/sst-peru/sst-api/pull/12) · [sst-web#11](https://github.com/sst-peru/sst-web/pull/11) |
+| 33 | US108 | Planes y suscripción | Implementada | [sst-api#12](https://github.com/sst-peru/sst-api/pull/12) · [sst-web#11](https://github.com/sst-peru/sst-web/pull/11) |
+| 34 | US109 | Exportación completa de mis datos | Implementada | [sst-api#12](https://github.com/sst-peru/sst-api/pull/12) · [sst-web#11](https://github.com/sst-peru/sst-web/pull/11) |
+| 35 | US110 | Respaldo y continuidad | Implementada | Existente (TS21) |
+| 36 | US113 | Registro de auditoría de accesos | Implementada | [sst-api#10](https://github.com/sst-peru/sst-api/pull/10) · [sst-web#11](https://github.com/sst-peru/sst-web/pull/11) |
+| 37 | US114 | Cierre de sesión remoto | Implementada | [sst-api#10](https://github.com/sst-peru/sst-api/pull/10) · [sst-web#11](https://github.com/sst-peru/sst-web/pull/11) |
+| 38 | US115 | Política de retención de evidencia | Implementada | [sst-api#10](https://github.com/sst-peru/sst-api/pull/10) |
+| 39 | US121 | Convocatoria y asistencia del comité | Implementada | Existente |
+| 40 | US122 | Elección de representantes de los trabajadores | Implementada | [sst-api#12](https://github.com/sst-peru/sst-api/pull/12) · [sst-web#11](https://github.com/sst-peru/sst-web/pull/11) |
+| 41 | US123 | Exportar el tablero a PDF | Implementada | [sst-api#12](https://github.com/sst-peru/sst-api/pull/12) · [sst-web#11](https://github.com/sst-peru/sst-web/pull/11) |
+| 42 | US124 | Comparar periodos | Implementada | [sst-api#12](https://github.com/sst-peru/sst-api/pull/12) · [sst-web#11](https://github.com/sst-peru/sst-web/pull/11) |
+| 43 | US127 | Interfaz accesible para lectores de pantalla | API y web implementados; app Android pendiente | [sst-web#11](https://github.com/sst-peru/sst-web/pull/11) |
+| 44 | US128 | Modo de alto contraste | API y web implementados; app Android pendiente | [sst-web#11](https://github.com/sst-peru/sst-web/pull/11) |
+| 45 | TS14 | APK publicado por el pipeline | Pendiente | Corresponde a `sst-mobile` |
+| 46 | TS15 | Generación de evidencia en Excel | Implementada | Existente |
+| 47 | TS16 | Informe compilable y con índice verificado | Implementada | `tools/build.py` |
+| 48 | TS17 | Servicio de notificaciones push | API implementado; falta el proyecto de Firebase y la app | [sst-api#9](https://github.com/sst-peru/sst-api/pull/9) |
+| 49 | TS18 | Tareas programadas en el servidor | Implementada | [sst-api#9](https://github.com/sst-peru/sst-api/pull/9) |
+| 50 | TS20 | Registro de auditoría | Implementada | [sst-api#10](https://github.com/sst-peru/sst-api/pull/10) |
+| 51 | TS26 | Pruebas de extremo a extremo de la web | Implementada | [sst-web#11](https://github.com/sst-peru/sst-web/pull/11) |
+| 52 | TS27 | Pruebas instrumentadas del cliente móvil | Pendiente | Corresponde a `sst-mobile` |
+| 53 | TS29 | Cifrado de datos personales en reposo | Implementada | [sst-api#10](https://github.com/sst-peru/sst-api/pull/10) |
+| 54 | TS32 | Accesibilidad verificada en el pipeline | Web implementada; móvil pendiente | [sst-web#11](https://github.com/sst-peru/sst-web/pull/11) |
+| 55 | TS33 | Textos externalizados para traducción | Web: estructura externalizada; resto de pantallas y móvil pendientes | [sst-web#11](https://github.com/sst-peru/sst-web/pull/11) |
+| 56 | TS34 | Entorno reproducible con contenedores | Implementada | [sst-api#12](https://github.com/sst-peru/sst-api/pull/12) · [sst-web#11](https://github.com/sst-peru/sst-web/pull/11) (sin ejecutar en este corte) |
+
+"Existente" indica que la funcionalidad ya estaba en el producto antes del Sprint 4 y se verificó
+contra el código. La suite del API pasó de 211 a 263 pruebas, y la web incorpora 14 pruebas de
+extremo a extremo y de accesibilidad que el pipeline ejecuta en cada Pull Request.
+
 ---
 
 #### Resumen de los cuatro sprints
@@ -3903,6 +3984,22 @@ contrastar las diferencias de contrato registradas en el Anexo G.
 | Privacidad | `/privacidad` | Consentimiento de datos personales y uso de la ubicación |
 | Usuarios y áreas | `/usuarios` | Alta de usuarios con rol y gestión de áreas |
 | Experimento | `/experimento` | Resultados comparados por variante |
+
+**Incremento del Sprint 4 en la web** ([sst-web#11](https://github.com/sst-peru/sst-web/pull/11), commit
+[`83db791`](https://github.com/sst-peru/sst-web/commit/83db791)):
+
+| Pantalla | Ruta | Historias |
+|---|---|---|
+| Notificaciones con contador, bandeja y preferencias por canal | `/notificaciones` | US100 a US105 |
+| Monitoreo de agentes | `/monitoreo-agentes` | US93 a US95 |
+| Contratistas y sus documentos | `/contratistas` | US96, US97 |
+| Permisos de trabajo de alto riesgo | `/permisos` | US99 |
+| Elección de representantes | `/comite` | US122 |
+| Tablero en PDF y comparación de periodos | `/` | US123, US124 |
+| Empresa y suscripción, exportación completa | `/empresa` | US107 a US109 |
+| Registro de auditoría | `/auditoria` | US113, TS20 |
+| Cerrar sesión en todos los dispositivos | `/privacidad` | US114 |
+| Alto contraste, saltar al contenido e idiomas | Barra superior | US127, US128, TS33 |
 
 **Protocolo de evidencia web.** Iniciar sesión como operario y supervisor, registrar un
 hallazgo, capturar su detalle antes y después de asignarlo y cerrarlo, y contrastar el indicador
@@ -4070,6 +4167,16 @@ Fuente: [serializador de registro](https://github.com/sst-peru/sst-api/blob/1b5e
 <p align="center"><img src="assets/img/evidencia-api-swagger.png" alt="Swagger del API" width="900"></p>
 
 *Figura. Documentación Swagger en /api/docs/ con los módulos del sistema de gestión.*
+
+**Incremento del Sprint 4 en el API.**
+
+| Pull Request | Módulos y endpoints | Historias |
+|---|---|---|
+| [sst-api#9](https://github.com/sst-peru/sst-api/pull/9) | `notifications/`, `notifications/preferences/`, `notifications/devices/`, `notifications/task-runs/` y el comando `tareas_programadas` | US100 a US105, TS17, TS18 |
+| [sst-api#10](https://github.com/sst-peru/sst-api/pull/10) | `audit-log/`, `auth/logout-all/`, cifrado de DNI y teléfono, retención de fotos | TS20, US113 a US115, TS29 |
+| [sst-api#11](https://github.com/sst-peru/sst-api/pull/11) | `agents/programs/`, `agents/measurements/`, `contractors/`, `contractors/documents/`, `work-permits/` | US93 a US99 |
+| [sst-api#12](https://github.com/sst-peru/sst-api/pull/12) | `committee/elections/`, `metrics/compare/`, `exports/dashboard.pdf`, `exports/full.zip`, `auth/company/subscription/`, `Dockerfile` y `docker-compose.yml` | US107 a US109, US122 a US124, TS34 |
+| [sst-api#13](https://github.com/sst-peru/sst-api/pull/13) | Usuario `admin` en los datos de demostración | — |
 
 ### 5.2.7. RESTful API documentation
 
@@ -5753,9 +5860,9 @@ solo el criterio de aceptación clave. El número (**#**) indica el orden de eje
 |---|---|---|---|---|---|---|---|---|
 | 1 | TB01 | Aviso de datos de demostración | Alta | El panel del experimento muestra un aviso visible cuando los datos provienen de la carga de demostración | 2 | Análisis de resultados (8.4.1): los datos del panel los genera `seed_demo` | Impide que datos simulados se lean como resultados del experimento | Implementada |
 | 2 | TB02 | Intervalo de confianza en los resultados | Alta | Los resultados muestran la diferencia estimada con su intervalo al 95 % | 5 | Análisis de resultados (8.4.1) y selección de métodos (8.2.6) | Sin el intervalo, el panel comunica una diferencia sin su precisión | Implementada |
-| 3 | TB05 | Aviso de cierre al reportante | Media | Cuando se cierra un hallazgo, quien lo reportó recibe la notificación con la acción correctiva aplicada | 5 | Entrevistas E1 y E4 (6.3.2, simuladas) y pregunta Q11 (8.4.2) | Cierra el circuito de retroalimentación: el operario que no ve resultado deja de reportar | Pendiente |
-| 4 | TB04 | Notificación de hallazgo crítico | Media | Un hallazgo crítico abierto por más de 24 horas notifica al supervisor y deja registro del envío | 5 | Métrica M02 MTTR (8.2.2) y pregunta Q4 (EXP-02) | Reduce el tiempo medio de resolución (MTTR) ante hallazgos críticos, que es el tiempo en que el trabajador sigue expuesto al peligro | Pendiente |
-| 5 | TB03 | Registro de auditoría de exportaciones | Baja | Cada exportación de evidencia registra el usuario, el recurso exportado y la fecha | 3 | Ley N° 29733 y plan de seguimiento (8.2.8, evento `evidencia_exportada`) | Obligación del tratamiento de datos personales; se exige antes de producción, pero no bloquea el experimento | Pendiente |
+| 3 | TB05 | Aviso de cierre al reportante | Media | Cuando se cierra un hallazgo, quien lo reportó recibe la notificación con la acción correctiva aplicada | 5 | Entrevistas E1 y E4 (6.3.2, simuladas) y pregunta Q11 (8.4.2) | Cierra el circuito de retroalimentación: el operario que no ve resultado deja de reportar | Implementada en API y web; app Android pendiente |
+| 4 | TB04 | Notificación de hallazgo crítico | Media | Un hallazgo crítico abierto por más de 24 horas notifica al supervisor y deja registro del envío | 5 | Métrica M02 MTTR (8.2.2) y pregunta Q4 (EXP-02) | Reduce el tiempo medio de resolución (MTTR) ante hallazgos críticos, que es el tiempo en que el trabajador sigue expuesto al peligro | Implementada en API y web; app Android pendiente |
+| 5 | TB03 | Registro de auditoría de exportaciones | Baja | Cada exportación de evidencia registra el usuario, el recurso exportado y la fecha | 3 | Ley N° 29733 y plan de seguimiento (8.2.8, evento `evidencia_exportada`) | Obligación del tratamiento de datos personales; se exige antes de producción, pero no bloquea el experimento | Implementada |
 
 ### 8.3.3. Pipeline-supported, Experiment-Driven To-Be Software Platform Lifecycle
 
@@ -5794,8 +5901,8 @@ implementaron las dos historias que hacen legible el experimento (TB01 y TB02), 
 trazabilidad (TB05, TB04 y TB03). Cada incremento se presenta en dos bloques: una ficha resumen
 y el desglose operativo de sus work-items.
 
-**Avance del To-Be Product Backlog:** 2 de 5 historias completadas · 7 de 20 Story Points
-ejecutados · 6 de 17 work-items hechos.
+**Avance del To-Be Product Backlog:** 3 de 5 historias completadas y 2 implementadas en API y
+web con su parte Android pendiente (TB04 y TB05) · 15 de 17 work-items hechos al 30/11/2026.
 
 **Regla de estimación.** Se aplica la misma regla declarada en la sección 5.2.1 para los sprints
 del Capítulo V: cada Story Point equivale a una hora, y esas horas se reparten entre los
@@ -5856,25 +5963,25 @@ en 5.2.1, la velocidad no se ha medido contra una capacidad observada del equipo
 | Story Points | 13 |
 | Work-items | 11 |
 | Horas estimadas | 13 |
-| Capacidad | Responsables por asignar; no se midió una capacidad observada del equipo |
-| Estado | **En curso** — 0/3 historias · 0/13 SP · 0/11 work-items al 25/11/2026 |
+| Capacidad | Un integrante con commits en el sprint; no se midió una capacidad observada del equipo |
+| Estado | **API y web implementados** — 9/11 work-items al 30/11/2026. Pendientes los dos work-items de Android (SprintTB-T008 y SprintTB-T013) |
 | Incremento entregable | El operario recibe aviso cuando su hallazgo se cierra, con la acción correctiva aplicada; el supervisor es notificado de cada hallazgo crítico sin atender; toda exportación de evidencia queda registrada con usuario, recurso y fecha. |
 
 **Desglose operativo**
 
 | ID Historia | ID Tarea | Descripción de la tarea (work-item) | Área | Responsable | Horas est. | Estado | Evidencia |
 |---|---|---|---|---|---|---|---|
-| TB05 | SprintTB-T007 | Emitir en el API una notificación al reportante cuando su hallazgo cambia a Cerrado | Backend | Por asignar | 1,5 | Pendiente | — |
+| TB05 | SprintTB-T007 | Emitir en el API una notificación al reportante cuando su hallazgo cambia a Cerrado | Backend | Villafuerte Tapia Renzo Alonso | 1,5 | Hecho | `sst-api` `b6fead1` ([sst-api#9](https://github.com/sst-peru/sst-api/pull/9)) |
 | TB05 | SprintTB-T008 | Mostrar en la aplicación Android la notificación de cierre con la acción correctiva aplicada | Móvil | Por asignar | 1,5 | Pendiente | — |
-| TB05 | SprintTB-T009 | Mostrar en el panel web el aviso de cierre en el seguimiento del reporte | Web | Por asignar | 1 | Pendiente | — |
-| TB05 | SprintTB-T010 | Cubrir el aviso de cierre con pruebas automatizadas | QA | Por asignar | 1 | Pendiente | — |
-| TB04 | SprintTB-T011 | Disparar en el API una notificación a los supervisores al registrarse un hallazgo de severidad crítica | Backend | Por asignar | 2 | Pendiente | — |
-| TB04 | SprintTB-T012 | Mostrar en el panel web la alerta de hallazgo crítico con acceso directo al detalle | Web | Por asignar | 1 | Pendiente | — |
+| TB05 | SprintTB-T009 | Mostrar en el panel web el aviso de cierre en el seguimiento del reporte | Web | Villafuerte Tapia Renzo Alonso | 1 | Hecho | `sst-web` `83db791`: bandeja de notificaciones con el aviso de cierre |
+| TB05 | SprintTB-T010 | Cubrir el aviso de cierre con pruebas automatizadas | QA | Villafuerte Tapia Renzo Alonso | 1 | Hecho | `test_cerrar_avisa_al_reportante_con_la_accion_correctiva` |
+| TB04 | SprintTB-T011 | Disparar en el API una notificación a los supervisores al registrarse un hallazgo de severidad crítica | Backend | Villafuerte Tapia Renzo Alonso | 2 | Hecho | `sst-api` `b6fead1`: tarea `avisar_criticos_sin_asignar` ([sst-api#9](https://github.com/sst-peru/sst-api/pull/9)) |
+| TB04 | SprintTB-T012 | Mostrar en el panel web la alerta de hallazgo crítico con acceso directo al detalle | Web | Villafuerte Tapia Renzo Alonso | 1 | Hecho | `sst-web` `83db791`: aviso en la bandeja con acceso al detalle |
 | TB04 | SprintTB-T013 | Mostrar en la aplicación Android la notificación de hallazgo crítico | Móvil | Por asignar | 1 | Pendiente | — |
-| TB04 | SprintTB-T014 | Cubrir la notificación de hallazgo crítico con pruebas automatizadas | QA | Por asignar | 1 | Pendiente | — |
-| TB03 | SprintTB-T015 | Registrar en el API usuario, fecha y tipo de cada exportación de evidencia | Backend | Por asignar | 1,5 | Pendiente | — |
-| TB03 | SprintTB-T016 | Construir en el panel web la consulta del registro de exportaciones | Web | Por asignar | 1 | Pendiente | — |
-| TB03 | SprintTB-T017 | Cubrir el registro de exportaciones con pruebas automatizadas | QA | Por asignar | 0,5 | Pendiente | — |
+| TB04 | SprintTB-T014 | Cubrir la notificación de hallazgo crítico con pruebas automatizadas | QA | Villafuerte Tapia Renzo Alonso | 1 | Hecho | `test_critico_sin_asignar_avisa_una_sola_vez` |
+| TB03 | SprintTB-T015 | Registrar en el API usuario, fecha y tipo de cada exportación de evidencia | Backend | Villafuerte Tapia Renzo Alonso | 1,5 | Hecho | `sst-api` `be60f56` ([sst-api#10](https://github.com/sst-peru/sst-api/pull/10)) |
+| TB03 | SprintTB-T016 | Construir en el panel web la consulta del registro de exportaciones | Web | Villafuerte Tapia Renzo Alonso | 1 | Hecho | `sst-web` `83db791`: pantalla `/auditoria` |
+| TB03 | SprintTB-T017 | Cubrir el registro de exportaciones con pruebas automatizadas | QA | Villafuerte Tapia Renzo Alonso | 0,5 | Hecho | `test_exportar_evidencia_queda_registrado` |
 
 | Área | Work-items | Horas |
 |---|---|---|
@@ -5913,7 +6020,7 @@ implementadas. El cambio está en el commit
 |---|---|---|
 | TB01 Aviso de datos de demostración | Lo primero que muestra el panel es el origen de los datos: si la empresa es la de demostración, lo declara, y avisa cuando la muestra no alcanza el mínimo por variante | Commit `9241253`; figura siguiente |
 | TB02 Intervalo de confianza en los resultados | El bloque de resultados muestra la diferencia observada con su intervalo al 95 % y responde en una línea si se distingue del azar. Si el intervalo contiene el cero, el bloque se muestra en ámbar y aclara que "no concluyente" no significa que las variantes sean iguales. La variación relativa (*lift*) pasa a ser un dato secundario | Commit `9241253`; figura siguiente |
-| TB05, TB04 y TB03 | Pendientes: el panel no muestra todavía el aviso de cierre, la alerta de hallazgo crítico ni la consulta del registro de exportaciones | Sin commit asociado |
+| TB05, TB04 y TB03 | La bandeja de notificaciones muestra el aviso de cierre y la alerta de hallazgo crítico con acceso al detalle; la pantalla de auditoría consulta las exportaciones | Commit `83db791` ([sst-web#11](https://github.com/sst-peru/sst-web/pull/11)) |
 
 <p align="center"><img src="assets/img/evidencia-web-experimento.png" alt="Panel del experimento A/B con intervalo de confianza" width="900"></p>
 
@@ -5938,8 +6045,8 @@ marca `synced_offline` que mide EXP-03.
 
 | Work-item | Historia | Estado | Evidencia |
 |---|---|---|---|
-| SprintTB-T008 | TB05 Aviso de cierre al reportante | Pendiente | Sin commit asociado |
-| SprintTB-T013 | TB04 Notificación de hallazgo crítico | Pendiente | Sin commit asociado |
+| SprintTB-T008 | TB05 Aviso de cierre al reportante | Pendiente | Sin commit asociado; el API ya emite el aviso |
+| SprintTB-T013 | TB04 Notificación de hallazgo crítico | Pendiente | Sin commit asociado; el API ya emite el aviso |
 
 #### 8.3.3.5. Implemented To-Be RESTful API and/or Serverless Backend Evidence
 
@@ -5972,10 +6079,14 @@ usuarios asignados que no reportaron cuentan como cero en lugar de quedar fuera 
 | `test_los_resultados_avisan_si_la_empresa_es_de_demostracion` | Aviso de datos de demostración (TB01) |
 | `test_un_operario_no_puede_borrar_el_experimento` | Protección del experimento en curso |
 
-Los work-items de API de TB05 (SprintTB-T007), TB04 (SprintTB-T011) y TB03 (SprintTB-T015) siguen
-pendientes. El API ya tiene un módulo `apps/notifications` con registro de cada correo enviado
-(historia técnica TS19), que hoy solo usa la recuperación de contraseña. Es la base sobre la que
-se construirán las notificaciones de TB05 y TB04, pero no las implementa.
+Los work-items de API de TB05 (SprintTB-T007) y TB04 (SprintTB-T011) se implementaron en el
+commit `b6fead1` ([sst-api#9](https://github.com/sst-peru/sst-api/pull/9)): al cerrar un hallazgo se avisa a quien lo reportó con la acción
+correctiva, y la tarea programada `avisar_criticos_sin_asignar` avisa a los gestores de cada
+hallazgo crítico que lleva más de 24 horas sin responsable, una sola vez y dejando registro del
+envío. TB03 (SprintTB-T015) se implementó en `be60f56` ([sst-api#10](https://github.com/sst-peru/sst-api/pull/10)): cada exportación de evidencia
+queda en el registro de auditoría con usuario, recurso y fecha, y el registro no se puede editar
+ni borrar. El API ya registra el celular para recibir push (`notifications/devices/`); falta
+configurar el proyecto de Firebase y la pantalla de Android.
 
 #### 8.3.3.6. Team Collaboration Insights
 
@@ -6725,11 +6836,13 @@ TB02): un número sin su incertidumbre afirma más de lo que se sabe.
 1. Ejecutar el piloto real de EXP-01 con los 24 participantes que el cálculo exige, junto con
    EXP-03, y entrevistar a los participantes al cierre (8.3.4) antes de decidir el formulario
    por defecto.
-2. Implementar el aviso de cierre al reportante (TB05) y la notificación de hallazgos críticos
-   (TB04), que siguen pendientes, porque la ausencia de consecuencia visible es una causa central
-   del abandono del reporte.
-3. Implementar el registro de auditoría de exportaciones (TB03), que exige el tratamiento de
-   datos personales bajo la Ley N° 29733.
+2. Completar en la aplicación Android el aviso de cierre al reportante (TB05) y la notificación
+   de hallazgos críticos (TB04), que ya funcionan en el API y en la web, y configurar el
+   proveedor de push: la ausencia de consecuencia visible es una causa central del abandono del
+   reporte, y el operario está en el celular, no en el panel.
+3. Medir el efecto del aviso de cierre sobre la frecuencia de reporte (Q11) en el mismo piloto
+   real, ahora que el registro de auditoría de exportaciones (TB03) y el resto del Sprint 4 ya
+   están implementados.
 4. Filtrar por empresa la búsqueda por UUID de la sincronización y mover el refresh token a una
    cookie `httpOnly` antes de cualquier uso en producción.
 5. Completar el pipeline hasta el despliegue automatizado y publicar la landing page, que hoy no
@@ -6955,8 +7068,8 @@ ni sus despliegues en esta actualización.
 
 | Componente | Commit consultado | Evidencia disponible |
 |---|---|---|
-| API | [`c9a4965`](https://github.com/sst-peru/sst-api/commit/c9a4965) | Rutas, serializadores, modelos, 185 funciones de prueba (`def test_`), workflows `ci.yml` y `commitlint.yml` |
-| Web | [`62cbf37`](https://github.com/sst-peru/sst-web/commit/62cbf37) | Rutas e interfaces React, cliente HTTP, panel del experimento (TB01 y TB02) y workflows `ci.yml` y `commitlint.yml` |
+| API | [`049fb23`](https://github.com/sst-peru/sst-api/commit/049fb23) (30/11/2026) | Rutas, serializadores, modelos, 237 funciones de prueba (`def test_`, 263 casos al ejecutar la suite), workflows `ci.yml` y `commitlint.yml`, `Dockerfile` y `docker-compose.yml` |
+| Web | [`83db791`](https://github.com/sst-peru/sst-web/commit/83db791) (30/11/2026) | Rutas e interfaces React del Sprint 4, cliente HTTP, 14 pruebas de Playwright y axe, workflows `ci.yml`, `commitlint.yml` y `e2e.yml` |
 | Android | [`811746c`](https://github.com/sst-peru/sst-mobile/commit/811746c) | Login, formularios rápido y largo, persistencia local, worker de sincronización, pantallas de gestión y workflows `ci.yml` y `commitlint.yml` |
 | Informe | Rama `develop` de `sst-report` | Markdown, herramientas de generación del índice y hook de commits |
 
@@ -6965,8 +7078,8 @@ ni sus despliegues en esta actualización.
 | El registro público asigna siempre el rol de operario (`e5e909d`) y lo cubre la prueba `test_el_registro_publico_no_permite_elegir_rol` | La restricción del alta pública queda acreditada en el código; ya no es una diferencia abierta |
 | La búsqueda de reintento por UUID (`apps/reports/views.py`) no filtra por empresa | La no duplicación dentro de una empresa no demuestra aislamiento entre empresas; requiere corrección antes de producción |
 | La aplicación Android integró pantallas de gestión en `811746c` | La paridad de detalle con la web todavía no se verificó pantalla por pantalla |
-| Las historias To-Be TB03, TB04 y TB05 no tienen commits asociados | Se documentan como pendientes en 8.3.3.1 a 8.3.3.5 |
-| La web y Android no tienen archivos de prueba automatizada en `develop` | La verificación automatizada se concentra en el API; los clientes se validan de forma manual |
+| Las historias To-Be TB03, TB04 y TB05 tienen commits en el API y la web (`b6fead1`, `be60f56`, `83db791`) | TB03 queda completa; TB04 y TB05 tienen pendiente su pantalla de Android (8.3.3.1) |
+| La web tiene pruebas de extremo a extremo y de accesibilidad en su pipeline; Android no tiene pruebas automatizadas en `develop` | El cliente Android se valida de forma manual |
 | No existe `.github/workflows/` en el repositorio del informe | Sus pipelines se documentan como propuestos, aunque el generador local sí existe |
 
 Este corte no descarta cambios en otras ramas o versiones no aportadas. Una evidencia posterior
@@ -6988,7 +7101,7 @@ debe actualizar el commit y el dictamen correspondiente, conservando la trazabil
 | 6.1 | Catálogo, ocho pruebas localizadas y escenarios BDD | JUnit XML, resultados de sistema y validación con usuarios |
 | 7.1 | Tres workflows de CI de producto | Ejecuciones exitosas enlazadas y protecciones verificadas |
 | 7.2–7.3 | Diseño de promoción y recuperación | Entornos, artefactos, despliegue y restauración ensayados |
-| 8.3.3.1–8.3.3.5 | Incremento To-Be del Sprint 2 completado: TB01 y TB02 implementadas con commits y pruebas | Sprint 4, en curso: implementación de TB03, TB04 y TB05 |
+| 8.3.3.1–8.3.3.5 | TB01 y TB02 (Sprint 2) y TB03, TB04 y TB05 (Sprint 4) implementadas en el API y la web con commits y pruebas | Pantallas de Android de TB04 y TB05 |
 | 8.3.4.2 | Ocho entrevistas To-Be transcritas por el entrevistador (cuatro por variante) | Grabaciones y entrevistas a participantes del piloto real, con su uso registrado en el sistema |
 | 8.4.1 | Análisis con datos de demostración, declarado no concluyente | Piloto real de EXP-01 con 24 participantes |
 | 8.5.1 | Aprendizajes y decisiones de la sesión de shareback | Fecha y modalidad de la sesión |
